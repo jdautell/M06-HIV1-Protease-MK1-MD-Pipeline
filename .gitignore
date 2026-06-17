@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# GROMACS large / binary trajectory and checkpoint files
+*.xtc
+*.trr
+*.cpt
+*.tpr
+*.edr
+*.log
